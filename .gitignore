@@ -1,0 +1,33 @@
+# ===== JavaScript =====
+
+# Node modules
+node_modules/
+
+# Optional npm cache
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional REPL history
+.node_repl_history
+
+# Output of 'npm pack'
+*.tgz
+
+# Yarn
+.yarn/
+.yarn-integrity
+
+# dotenv environment variables
+.env
+.env.test
+.env.production
+
+# Build output
+dist/
+build/
+
+# VS Code
+.vscode/
+
